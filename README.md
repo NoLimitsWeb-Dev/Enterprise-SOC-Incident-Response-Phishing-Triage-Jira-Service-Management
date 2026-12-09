@@ -95,13 +95,38 @@ Navigate to **Settings (gear icon) > Work items > Fields > Create new field** an
 
 3. **`Indicator of Compromise (IoC)`** (`Short text` — stores suspicious sender email, malicious URL, IP address, or SHA-256 file hash).
 
+<img width="1917" height="891" alt="image" src="https://github.com/user-attachments/assets/c2b68a6e-03a2-4439-8ecb-eafbf7c74405" />
+
 4. **`Affected Hostname / Asset ID`** (`Short text` — identifies impacted workstation, server, or user account).
 
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/05e79c12-57ee-43d2-b04e-3381af9bf6b4" />
+
 5. **`Containment Status`** (`Select List (single choice)` — `Uncontained`, `Endpoint Isolated`, `Account Disabled`, `Domain/URL Blocked`, `False Positive`).
+
+<img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/1ab948a0-5f6a-4e9d-963d-24b9b0fd1c1d" />
+
+6. Now Let's Add All 4 Fields to Your SOC Screens: Click Screens on the left sidebar of the Admin settings page, filter by SOC:
+
+<img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/4463089c-0914-4c5b-b0bb-c8f943e19cc7" />
+
+Click each of these four screen links one by one, scroll to the bottom, and use Select Field to add all 4 fields:
+
+1. Row 1: SOC: Jira Service Management: Incident Create Issue Screen (Used when employees report Phishing or Malware incidents).
+
+2. Row 2: SOC: Jira Service Management: Incident View/Edit Screen (Used by SOC analysts when triaging and updating Containment Status on incidents).
+
+3. Row 3: SOC: Jira Service Management: Request Fulfilment Create Issue Screen (Used when staff submit Firewall / URL Allowlist requests).
+
+4. Row 4: SOC: Jira Service Management: Request Fulfilment View/Edit Screen (Used by Security Architects when reviewing and approving allowlist requests).
+
+<img width="1148" height="313" alt="image" src="https://github.com/user-attachments/assets/6f921813-0c52-4b29-b555-02a33ca61201" />
 
 ---
 
 ### Step 3: Build the Employee Security Reporting Portal
+
+<img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/f0d668dc-5fde-49cc-8d9c-a2e0e5837cb8" />
+
 Go to **Space settings > Request management > Request types** and configure three intake forms under a **`Security & Threat Reporting`** portal group:
 
 1. **`Report Phishing or Suspicious Email`** (`[System] Incident`):
