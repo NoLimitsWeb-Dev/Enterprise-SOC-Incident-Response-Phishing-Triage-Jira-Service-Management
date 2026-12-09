@@ -333,6 +333,10 @@ Step 5: Name & Enable Rule 1
 	• Trigger (When): Work item created
 	• Condition (If): Work item fields condition → Field: Threat Category | Condition: equals | Value: Phishing / Suspicious Email
 	• Action 1 (Then): Edit work item → Set Priority to High and Labels to Phishing-Triage
+	
+	<img width="1912" height="897" alt="image" src="https://github.com/user-attachments/assets/b001221d-50b3-4799-a3eb-e8ad999350fc" />
+	* Click Next
+
 	• Action 2 (And): Create sub-tasks → Add these 3 phishing investigation sub-tasks:
 		1. Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation
 		2. Detonate URL / Attachment in Sandbox & Check Proxy Logs
