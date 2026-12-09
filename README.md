@@ -127,19 +127,138 @@ Click each of these four screen links one by one, scroll to the bottom, and use 
 
 <img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/f0d668dc-5fde-49cc-8d9c-a2e0e5837cb8" />
 
-Go to **Space settings > Request management > Request types** and configure three intake forms under a **`Security & Threat Reporting`** portal group:
+Go to **Space settings > Request management > Request types** . Once the Request types page opens, 
 
-1. **`Report Phishing or Suspicious Email`** (`[System] Incident`):
-   * **Fields:** `Summary` (renamed to *Email Subject*), `Threat Category` (default: `Phishing / Suspicious Email`), `Indicator of Compromise (IoC)` (*Sender Email / Malicious Link*), `Description` (*Additional Context*).
-2. **`Report Security Incident or Malware`** (`[System] Incident`):
-   * **Fields:** `Summary` (renamed to *Incident Title*), `Threat Category`, `Affected Hostname / Asset ID`, `Indicator of Compromise (IoC)`, `Urgency` (`Critical`, `High`, `Medium`, `Low`).
-3. **`Request Firewall / URL Allowlist Exception`** (`[System] Service request with approvals`):
-   * **Fields:** `Summary` (renamed to *Business Justification*), `Indicator of Compromise (IoC)` (*Target Domain / IP / Port*), `Approvers` (*Security Architect Sign-Off*).
+1. Click the purple underlined portal groups link.
+
+<img width="1916" height="913" alt="image" src="https://github.com/user-attachments/assets/e3a2ace0-c428-44cf-9133-44ab28ae36b6" />
+
+2. Add a new group named Security & Threat Reporting and save it.
+
+<img width="1916" height="905" alt="image" src="https://github.com/user-attachments/assets/3634de1a-7514-4865-84e4-07e4ddaac72a" />
+
+3. Click the Create portal group button.
+
+3. Type Security & Threat Reporting as the group name
+
+<img width="1896" height="903" alt="image" src="https://github.com/user-attachments/assets/a52c9dbe-032b-4db5-ad5b-7bc1212176a8" />
+
+4. Add a Temporary Form: Click the blue + Add request form link right inside your Security & Threat Reporting box, pick any existing form from the list (like   Report a system problem), and add it.
+
+<img width="1895" height="900" alt="image" src="https://github.com/user-attachments/assets/e66c22ad-06d1-4a34-8dac-8b6774e6e12a" />
+
+5. Click Save (or Create).
 
 ---
 
-### Step 4: Automate NIST Incident Response Playbooks (Jira Automation)
-Navigate to **Space settings > Automation > Create flow** and build two core SecOps automation rules:
+### Create Your 3 Custom SOC Forms: 
+
+1. Click Request management > Request types, click Create request type > Create blank
+
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/71542a4c-8453-4baf-8af3-76de1c627873" />
+
+2. Let's Assign the three custom security forms:
+
+Let's Enter these values on the left side of your screen:
+• Name: Report Phishing or Suspicious Email
+• Description: Report suspicious emails, malicious links, or phishing attempts to the SOC team.
+• Portal group: Select Security & Threat Reporting.
+• Work type: Change to [System] Incident.
+
+<img width="1907" height="912" alt="image" src="https://github.com/user-attachments/assets/df36dbcf-13ff-4ade-9a20-8f4c2cbfa57f" />
+
+3. Click the blue Add to space button.
+
+---
+
+<img width="1915" height="911" alt="image" src="https://github.com/user-attachments/assets/490fcba4-f3e4-4b3c-8e28-d9337098913f" />
+
+### Step 1: Configure Form 1 (Report Phishing or Suspicious Email)
+
+1. Rename Summary: Click on Summary in the center panel, change its Display name to Email Subject.
+
+2. Add Threat Category: In the right-hand Fields search box (Type to search all fields), type Threat Category, drag it onto the center form below Email Subject, click it, and check Required.
+
+3. Add Indicator of Compromise (IoC): Search for Indicator of Compromise (IoC) on the right, drag it onto the form, change its Display name to Sender Email / Malicious Link, and check Required.
+
+4. Add Description: Search for Description on the right and drag it onto the form so employees can paste email headers or extra context.
+
+<img width="1917" height="908" alt="image" src="https://github.com/user-attachments/assets/43ac9709-7802-41e1-a6c1-d68f6bce8525" />
+
+5. Click the blue Save changes button.
+
+---
+
+### Step 2: Create Forms 2 and 3 in Security & Threat Reporting
+
+Click <- Back to request types at the top-left of the form area and click Create request type > Create blank twice more:
+
+### Form 2: Report Security Incident or Malware
+
+1. Initial Setup Screen (Create request type > Create blank)
+
+• Name: Report Security Incident or Malware
+• Description: Report endpoint malware, ransomware alerts, unauthorized access, or lost company devices to the SOC.
+• Portal group: Security & Threat Reporting
+• Work type: [System] Incident
+
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/21498c68-aa8c-4bfa-b255-a4b427d2f3bc" />
+
+• Click Add to space.
+
+2. Form Fields Layout (Request form tab)
+
+Let's Drag these following fields from the right-hand panel onto the center form in this order:
+1. Summary (Already on the form) → Click it, set Display name to Incident Title, keep Required checked.
+2. Threat Category → Drag onto form, check Required.
+3. Affected Hostname / Asset ID → Drag onto form, check Required.
+4. Indicator of Compromise (IoC) → Drag onto form, set Display name to Suspicious File Hash, IP, or URL, leave Required unchecked (optional).
+5. Urgency → Drag onto form, check Required.
+6. Description → Drag onto form, leave Required unchecked (optional).
+
+<img width="1917" height="883" alt="image" src="https://github.com/user-attachments/assets/944a65c6-bd3f-480e-bf42-1b226dd8ba41" />
+
+• Click the blue Save changes button.
+
+
+### Form 3: Request Firewall / URL Allowlist Exception
+
+1. Initial Setup Screen (<- Back to request types > Create request type > Create blank)
+
+• Name: Request Firewall / URL Allowlist Exception
+• Description: Request a firewall port opening or web proxy URL allowlist exception with Security Architect approval.
+• Portal group: Security & Threat Reporting
+• Work type: [System] Service request with approvals
+
+<img width="1916" height="902" alt="image" src="https://github.com/user-attachments/assets/8c8bbcba-0d17-484c-87d9-478fbd0834dc" />
+
+• Click Add to space.
+
+2. Form Fields Layout (Request form tab)
+
+Drag these fields from the right-hand panel onto the center form in this order:
+1. Summary (Already on the form) → Click it, set Display name to Business Justification, keep Required checked.
+2. Indicator of Compromise (IoC) → Drag onto form, set Display name to Target Domain / IP Address / Port, check Required.
+3. Approvers → Drag onto form, set Display name to Security Architect Approver, check Required.
+4. Description → Drag onto form, leave Required unchecked (optional).
+
+<img width="1915" height="906" alt="image" src="https://github.com/user-attachments/assets/31419a59-dfd9-4c4b-927c-823cb56ed1f5" />
+
+• Click the blue Save changes button at the bottom right.
+
+---
+
+### Step 3: Automate NIST Incident Response Playbooks (Jira Automation)
+
+Navigate to **Space settings > Automation 
+
+<img width="1906" height="907" alt="image" src="https://github.com/user-attachments/assets/8a23e6e8-2d3e-44fc-b1b5-5c7865285725" />
+
+> Create flow** and build two core SecOps automation rules:
+
+<img width="1912" height="905" alt="image" src="https://github.com/user-attachments/assets/72fd4222-553c-4c31-88ed-a122125f3f37" />
+
+Click Create from scratch
 
 #### Rule 1: `SOC Playbook - Critical Threat Escalation & NIST Checklist`
 * **Trigger:** `Work item created`
