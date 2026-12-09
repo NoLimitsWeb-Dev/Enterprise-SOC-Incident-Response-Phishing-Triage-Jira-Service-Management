@@ -260,26 +260,91 @@ Navigate to **Space settings > Automation
 
 Click Create from scratch
 
-#### Rule 1: `SOC Playbook - Critical Threat Escalation & NIST Checklist`
-* **Trigger:** `Work item created`
-* **Condition:** `Threat Category` is one of `Credential Compromise / Account Takeover` OR `Malware / Ransomware Execution`
-* **Action 1 (Auto-Escalate Priority):** Edit work item → Set **Priority** to **`Highest`**.
-* **Action 2 (Tag for P1 Triage):** Edit work item → Add label **`P1-Critical-SOC`**.
-* **Action 3 (Generate 4-Phase NIST IR Subtasks):** Create sub-tasks under the trigger incident:
-  1. `[Phase 1 - Triage] Validate IoCs & Determine Blast Radius`
-  2. `[Phase 2 - Containment] Isolate Endpoint / Disable Compromised Account`
-  3. `[Phase 3 - Eradication & Recovery] Remove Persistence & Restore Clean Baseline`
-  4. `[Phase 4 - Post-Incident] Document Root Cause & Update Detection Rules`
 
-#### Rule 2: `SOC Playbook - Phishing Triage Checklist`
-* **Trigger:** `Work item created`
-* **Condition:** `Threat Category` equals `Phishing / Suspicious Email`
-* **Action 1:** Set **Priority** to **`High`** and add label **`Phishing-Triage`**.
-* **Action 2:** Create 3 phishing investigation sub-tasks:
-  1. `Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation`
-  2. `Detonate URL / Attachment in Sandbox & Check Proxy Logs`
-  3. `Purge Phishing Email from Mailboxes & Block Malicious Sender/Domain`
+---
 
+# Rule 1 (SOC Playbook - Critical Threat Escalation & NIST Checklist)
+
+### Step 1: Add the Trigger (Work item created)
+
+<img width="1901" height="902" alt="image" src="https://github.com/user-attachments/assets/3e628244-cf02-4939-a189-cb53f074c75b" />
+
+1. Click Work item created (under the Add a trigger).
+
+<img width="1891" height="902" alt="image" src="https://github.com/user-attachments/assets/89ea4da2-bfa4-4514-b530-0b2eb2975d4d" />
+
+2. Click Next.
+
+### Step 2: Add the Condition (Threat Category)
+
+1. Click the + icon below the trigger block on the canvas and select If: Add a condition > Work item fields condition.
+2. Configure the condition:
+	• Field: Select Threat Category.
+	• Condition: Select is one of.
+	• Value: Select Credential Compromise / Account Takeover and Malware / Ransomware Execution.
+
+<img width="1917" height="901" alt="image" src="https://github.com/user-attachments/assets/e86e78fa-54d3-4eb0-a772-b98a5c09da99" />
+
+3. Click Next.
+
+### Step 3: Add Action 1 (Edit work item — Priority & Label)
+
+1. Click Then: Add an action > Edit work item.
+2. Click Choose fields to set and select Priority and Labels:
+	• Priority: Set to Highest.
+	• Labels: Type P1-Critical-SOC and press Enter.
+
+<img width="1915" height="902" alt="image" src="https://github.com/user-attachments/assets/f1aa5b1b-eb64-4c2e-9e14-fc0b2e9d3ba5" />
+
+3. Click Next.
+
+### Step 4: Add Action 2 (Create sub-tasks — 4 NIST IR Phases)
+
+1. Click + Add component > Then: Add an action > Create sub-tasks.
+2. Add these 4 separate subtask summaries (clicking + Add another sub-task for each one):
+	• [Phase 1 - Triage] Validate IoCs & Determine Blast Radius
+	• [Phase 2 - Containment] Isolate Endpoint / Disable Compromised Account
+	• [Phase 3 - Eradication & Recovery] Remove Persistence & Restore Clean Baseline
+	• [Phase 4 - Post-Incident] Document Root Cause & Update Detection Rules
+
+<img width="1902" height="886" alt="image" src="https://github.com/user-attachments/assets/86960700-187e-47e4-a875-58d8d5b6e496" />
+
+3. Click Next.
+
+Step 5: Name & Enable Rule 1
+
+1. Click Untitled flow at the top-left of the canvas, rename it to SOC Playbook - Critical Threat Escalation & NIST Checklist, and click the ✓ checkmark.
+
+<img width="1901" height="902" alt="image" src="https://github.com/user-attachments/assets/b6fad5b1-c2ea-41f6-8297-7efea5d01471" />
+
+2. Click Save and enable in the top-right corner.
+
+<img width="1901" height="887" alt="image" src="https://github.com/user-attachments/assets/36aaed00-b3fc-4a66-a64e-ad40b5bf53ca" />
+
+---
+
+# Rule 2 (SOC Playbook - Phishing Triage Checklist)
+
+1. Click the <- back arrow right next to SOC Playbook - Critical Threat Escalation & NIST Checklist (at the top-left of the canvas) to return to the Automation list.
+
+<img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/75c08290-563c-4807-8af0-745e309ac10c" />
+
+2. Click Create flow > Create from scratch and build your second playbook:
+	• Trigger (When): Work item created
+	• Condition (If): Work item fields condition → Field: Threat Category | Condition: equals | Value: Phishing / Suspicious Email
+	• Action 1 (Then): Edit work item → Set Priority to High and Labels to Phishing-Triage
+	• Action 2 (And): Create sub-tasks → Add these 3 phishing investigation sub-tasks:
+		1. Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation
+		2. Detonate URL / Attachment in Sandbox & Check Proxy Logs
+		3. Purge Phishing Email from Mailboxes & Block Malicious Sender/Domain
+3. Name & Turn On: Name it SOC Playbook - Phishing Triage Checklist and click Save and enable.
+
+
+
+
+Step 2: Configure Severity-Based SOC SLA Timers
+
+Once Rule 2 is enabled, look at the left sidebar under Operations (right below Channels & self service) and click Operations > SLAs to set up your 15-minute P1 triage SLA and 1-hour P1 containment SLA.
 ---
 
 ### Step 5: Configure Severity-Based SOC SLA Timers
