@@ -338,34 +338,46 @@ Step 5: Name & Enable Rule 1
 	* Click Next
 
 	• Action 2 (And): Create sub-tasks → Add these 3 phishing investigation sub-tasks:
-		1. Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation
-		2. Detonate URL / Attachment in Sandbox & Check Proxy Logs
-		3. Purge Phishing Email from Mailboxes & Block Malicious Sender/Domain
 
-<img width="1917" height="910" alt="Screenshot 2026-12-10 104747" src="https://github.com/user-attachments/assets/40d10073-22e8-438b-b334-b0cd4338c3db" />
+   		1. Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation
 
-3. 24/7 SOC Coverage (Recommended): Click each Sample 9-5 Calendar dropdown and change it to 24/7 Calendar (if available) so critical P1 security incidents count down continuously around the clock rather than pausing overnight.
+   		2. Detonate URL / Attachment in Sandbox & Check Proxy Logs
+
+   		3. Purge Phishing Email from Mailboxes & Block Malicious Sender/Domain
 
 4. Name & Turn On: Name it SOC Playbook - Phishing Triage Checklist and click Save and enable.
 
-
-Step 2: Configure Severity-Based SOC SLA Timers
-
-Once Rule 2 is enabled, look at the left sidebar under Operations (right below Channels & self service) and click Operations > SLAs to set up your 15-minute P1 triage SLA and 1-hour P1 containment SLA.
-
 ---
 
+### Configure Severity-Based SOC SLA Timers
+
+Click Operations > SLAs to set up your 15-minute P1 triage SLA and 1-hour P1 containment SLA.
+
 ### Step 5: Configure Severity-Based SOC SLA Timers
+
 Go to **Space settings > SLAs** and configure response and containment targets:
+
 * **Time to First Triage:**
+
   * `Priority = Highest (P1)`: **15m**
+
   * `Priority = High (P2)`: **30m**
+
   * `All remaining issues`: **2h**
-* **Time to Containment & Resolution:**
+
+*  **Time to Containment & Resolution:**
+
   * `Priority = Highest (P1)`: **1h**
+  
   * `Priority = High (P2)`: **4h**
+  
   * `All remaining issues`: **24h**
 
+<img width="1917" height="910" alt="Screenshot 2026-12-10 104747" src="https://github.com/user-attachments/assets/40d10073-22e8-438b-b334-b0cd4338c3db" />
+
+24/7 SOC Coverage (Recommended): Click each Sample 9-5 Calendar dropdown and change it to 24/7 Calendar (if available) so critical P1 security incidents count down continuously around the clock rather than pausing overnight.
+
+Click Save
 ---
 
 ### Step 6: Build the Live Executive SOC Dashboard
