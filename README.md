@@ -341,9 +341,12 @@ Step 5: Name & Enable Rule 1
 		1. Inspect Email Headers (SPF / DKIM / DMARC) & Sender Reputation
 		2. Detonate URL / Attachment in Sandbox & Check Proxy Logs
 		3. Purge Phishing Email from Mailboxes & Block Malicious Sender/Domain
-3. Name & Turn On: Name it SOC Playbook - Phishing Triage Checklist and click Save and enable.
 
+<img width="1917" height="910" alt="Screenshot 2026-12-10 104747" src="https://github.com/user-attachments/assets/40d10073-22e8-438b-b334-b0cd4338c3db" />
 
+3. 24/7 SOC Coverage (Recommended): Click each Sample 9-5 Calendar dropdown and change it to 24/7 Calendar (if available) so critical P1 security incidents count down continuously around the clock rather than pausing overnight.
+
+4. Name & Turn On: Name it SOC Playbook - Phishing Triage Checklist and click Save and enable.
 
 
 Step 2: Configure Severity-Based SOC SLA Timers
