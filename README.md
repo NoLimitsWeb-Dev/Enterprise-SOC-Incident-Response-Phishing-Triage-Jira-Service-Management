@@ -352,6 +352,7 @@ Step 5: Name & Enable Rule 1
 Step 2: Configure Severity-Based SOC SLA Timers
 
 Once Rule 2 is enabled, look at the left sidebar under Operations (right below Channels & self service) and click Operations > SLAs to set up your 15-minute P1 triage SLA and 1-hour P1 containment SLA.
+
 ---
 
 ### Step 5: Configure Severity-Based SOC SLA Timers
