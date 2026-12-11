@@ -357,27 +357,44 @@ Click Operations > SLAs to set up your 15-minute P1 triage SLA and 1-hour P1 con
 
 Go to **Space settings > SLAs** and configure response and containment targets:
 
-* **Time to First Triage:**
+<img width="1915" height="900" alt="image" src="https://github.com/user-attachments/assets/4bd79c6a-5560-41ea-91ed-82b9ef5a2b68" />
 
-  * `Priority = Highest (P1)`: **15m**
+* **Edit Time to first response:**
 
-  * `Priority = High (P2)`: **30m**
+1. Leave "Ticket category" = "Service requests" untouched.
 
-  * `All remaining issues`: **2h**
+2. Edit its five rows to:
+	• Highest: 15m
+	• High: 30m
+	• Medium: 2h
+	• Low: 2h
+	• All remaining priorities: 2h
 
-*  **Time to Containment & Resolution:**
+3. Switch each Sample 9-5 Calendar dropdown to 24/7 Calendar (Default) (including All remaining work items at 24h).
 
-  * `Priority = Highest (P1)`: **1h**
-  
-  * `Priority = High (P2)`: **4h**
-  
-  * `All remaining issues`: **24h**
+4. Scroll down and click Save.
 
 <img width="1917" height="910" alt="Screenshot 2026-12-10 104747" src="https://github.com/user-attachments/assets/40d10073-22e8-438b-b334-b0cd4338c3db" />
 
-24/7 SOC Coverage (Recommended): Click each Sample 9-5 Calendar dropdown and change it to 24/7 Calendar (if available) so critical P1 security incidents count down continuously around the clock rather than pausing overnight.
 
-Click Save
+* **Edit Time to resolution (Middle Row)**
+
+1. Open Space settings > Request management > SLAs > Time to resolution > Edit.
+
+2. Delete the "Ticket category" = Incidents card (X), just like you did on first response.
+
+3. On the remaining "Ticket category" = "Service requests" card, set
+   * Highest = 1h,
+   * High = 4h,
+   * Medium / Low / All remaining priorities = 24h, and All remaining work items = 24h, all on 24/7 Calendar (Default).
+
+<img width="1505" height="781" alt="Screenshot 2026-12-11 120120" src="https://github.com/user-attachments/assets/e22d8409-4010-4a81-baaf-b5b400b7a113" />
+
+4. Pick Time centric and click Save.
+
+5. Come back to SOC-5 and click ↻ Refresh under SLAs—Time to resolution should switch from within 24h to within 1h.
+
+<img width="1907" height="907" alt="image" src="https://github.com/user-attachments/assets/9e396a74-50e4-4836-82ec-6ebcac47ea41" />
 
 ---
 
@@ -393,17 +410,21 @@ Click Save
 
 <img width="1905" height="902" alt="Screenshot 2026-12-10 124929" src="https://github.com/user-attachments/assets/e095cfe3-17b1-4494-9cc0-c0776529b6b7" />
 
-Step 2: Submit Test 1 — Phishing Triage (SOC-1)
+### Step 2: Submit Test 1 — Phishing Triage (SOC-1)
 
 Click Report Phishing or Suspicious Email and enter these details:
+
 • Email Subject: Urgent: Wire Transfer Approval Required - CFO
+
 • Threat Category: Phishing / Suspicious Email
+
 • Sender Email / Malicious Link: billing-verify@apex-bank-secure.com
+
 • Description: Received suspicious wire request claiming to be from the CFO with an external login link.
 
 <img width="1891" height="896" alt="Screenshot 2026-12-10 124757" src="https://github.com/user-attachments/assets/7b5d90ec-b5f6-45eb-a1fc-93b5013f44d6" />
 
-• Click Send (or Create).
+• Click Send.
 
 <img width="1893" height="882" alt="Screenshot 2026-12-10 124821" src="https://github.com/user-attachments/assets/badf3c07-4076-49d7-a470-2d80faafad35" />
 
@@ -415,10 +436,15 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 <img width="1905" height="902" alt="Screenshot 2026-12-10 124929" src="https://github.com/user-attachments/assets/43e06408-1fe4-4a00-ada3-61dca7fca193" />
 
 • Incident Title: Suspicious PowerShell Beacon & LSASS Dump Attempt
+
 • Threat Category: Malware / Ransomware Execution
+
 • Affected Hostname / Asset ID: FIN-WKS-042
+
 • Suspicious File Hash, IP, or URL: 185.220.101.45
+
 • Urgency: Critical
+
 • Description: EDR flagged encoded PowerShell execution attempting credential access on Finance workstation.
 
 <img width="1896" height="908" alt="Screenshot 2026-12-10 125140" src="https://github.com/user-attachments/assets/8df6d90b-a920-499c-ab35-740e799aa6f5" />
@@ -431,8 +457,12 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 ### Step 4: Verify Your Automated Playbooks & SLA Timers
 
 1. Open SOC-1 and SOC-2 in your Jira agent queue (nolimitswebsoc.atlassian.net/jira/servicedesk/projects/SOC/queues).
+
 2. Verify that SOC-1 auto-escalated to High with the Phishing-Triage label and 3 phishing subtasks, while SOC-2 auto-escalated to Highest with the P1-Critical-SOC label and 4 NIST IR subtasks.
 
 <img width="1901" height="887" alt="Screenshot 2026-12-10 130008" src="https://github.com/user-attachments/assets/6c621854-e369-4d0e-97ea-5867ef4bca7d" />
 
 <img width="1897" height="907" alt="Screenshot 2026-12-10 125517" src="https://github.com/user-attachments/assets/d6a1efe3-7a6b-4767-aaed-fd16c51d8c1e" />
+
+<img width="1907" height="876" alt="image" src="https://github.com/user-attachments/assets/f5da0965-ff6c-47ab-9003-8cdafc8a89af" />
+<img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/f9411fc6-a31a-4269-8d8d-35cae7719015" />
