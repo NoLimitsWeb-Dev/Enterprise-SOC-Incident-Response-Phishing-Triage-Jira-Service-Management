@@ -460,9 +460,14 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 
 2. Verify that SOC-1 auto-escalated to High with the Phishing-Triage label and 3 phishing subtasks, while SOC-2 auto-escalated to Highest with the P1-Critical-SOC label and 4 NIST IR subtasks.
 
-<img width="1901" height="887" alt="Screenshot 2026-12-10 130008" src="https://github.com/user-attachments/assets/6c621854-e369-4d0e-97ea-5867ef4bca7d" />
+<img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/51e204a0-fe95-42b8-8693-db89db8cf9d4" />
 
-<img width="1897" height="907" alt="Screenshot 2026-12-10 125517" src="https://github.com/user-attachments/assets/d6a1efe3-7a6b-4767-aaed-fd16c51d8c1e" />
-
-<img width="1907" height="876" alt="image" src="https://github.com/user-attachments/assets/f5da0965-ff6c-47ab-9003-8cdafc8a89af" />
 <img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/f9411fc6-a31a-4269-8d8d-35cae7719015" />
+
+---
+
+• Create dashboard NoLimits SOC Operations & Threat Metrics (Dashboards > Create dashboard) with project = SOC gadgets: Filter Results, Pie Chart (Threat Category), Two-Dimensional Filter Statistics (Priority vs. Containment Status), and Created vs. Resolved.
+
+
+<img width="1917" height="915" alt="image" src="https://github.com/user-attachments/assets/94f0b4f7-028b-458c-9d91-11e2a44596d2" />
+
