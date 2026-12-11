@@ -364,10 +364,15 @@ Go to **Space settings > SLAs** and configure response and containment targets:
 1. Leave "Ticket category" = "Service requests" untouched.
 
 2. Edit its five rows to:
+	
 	• Highest: 15m
+	
 	• High: 30m
+	
 	• Medium: 2h
+	
 	• Low: 2h
+	
 	• All remaining priorities: 2h
 
 3. Switch each Sample 9-5 Calendar dropdown to 24/7 Calendar (Default) (including All remaining work items at 24h).
@@ -384,8 +389,11 @@ Go to **Space settings > SLAs** and configure response and containment targets:
 2. Delete the "Ticket category" = Incidents card (X), just like you did on first response.
 
 3. On the remaining "Ticket category" = "Service requests" card, set
+
    * Highest = 1h,
+
    * High = 4h,
+
    * Medium / Low / All remaining priorities = 24h, and All remaining work items = 24h, all on 24/7 Calendar (Default).
 
 <img width="1505" height="781" alt="Screenshot 2026-12-11 120120" src="https://github.com/user-attachments/assets/e22d8409-4010-4a81-baaf-b5b400b7a113" />
@@ -478,10 +486,12 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 
 2. Point Each One at Your Filter
 
-If you haven't saved SOC - All Incidents & Requests yet, open Filters (left sidebar) in a new tab so you don't lose this screen, run project = SOC, and save it. Then pick SOC - All Incidents & Requests inside each gadget:
 • Filter Results: Under Columns to display, keep Key, Summary, Threat Category, Indicator of Compromise (IoC), Priority, and Status, then click Save.
+
 • Pie Chart: Set Statistic Type to Threat Category, then click Save.
+
 • Two Dimensional Filter Statistics: Set XAxis to Priority and YAxis to Containment Status, then click Save.
+
 • Created vs. Resolved Chart: Leave the defaults (30 days) and click Save.
 
 <img width="1911" height="905" alt="image" src="https://github.com/user-attachments/assets/b69f2fd8-3e75-46af-a9eb-7794b88fa4ff" />
