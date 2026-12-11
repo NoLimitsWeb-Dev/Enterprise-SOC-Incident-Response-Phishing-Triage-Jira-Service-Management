@@ -4,7 +4,7 @@
 
 ---
 
-# Enterprise SOC Incident Response & Phishing Triage Portal (Jira Cloud)
+## Enterprise SOC Incident Response & Phishing Triage Portal (Jira Cloud)
 
 ## Overview
 
@@ -378,12 +378,61 @@ Go to **Space settings > SLAs** and configure response and containment targets:
 24/7 SOC Coverage (Recommended): Click each Sample 9-5 Calendar dropdown and change it to 24/7 Calendar (if available) so critical P1 security incidents count down continuously around the clock rather than pausing overnight.
 
 Click Save
+
 ---
 
-### Step 6: Build the Live Executive SOC Dashboard
-1. Click **Dashboards > Create dashboard** in the top navigation bar and name it **`NoLimits SOC Operations & Threat Metrics`**.
-2. Add four visual gadgets filtered to `project = SOC`:
-   * **Filter Results:** *Active P1/P2 Security Incidents* (showing Key, Summary, Threat Category, IoC, Priority, and SLA timer).
-   * **Pie Chart:** *Incidents by Threat Category* (visualizes top attack vectors such as Phishing vs. Malware).
-   * **Two-Dimensional Filter Statistics:** *Analyst Queue by Priority & Containment Status*.
-   * **Created vs. Resolved Chart:** *SOC Incident Volume & Resolution Velocity*.
+## Build the Live Executive SOC Dashboard
+
+### Step 1: Open Your NoLimits SOC & Incident Response Portal
+
+<img width="1912" height="908" alt="Screenshot 2026-12-10 124341" src="https://github.com/user-attachments/assets/bb98faeb-c42a-46c8-824c-e76263b98076" />
+
+1. Click Portals v in the top blue navigation bar (or scroll down slightly on this page).
+
+2. Select NoLimits SOC & Incident Response, then click Security & Threat Reporting.
+
+<img width="1905" height="902" alt="Screenshot 2026-12-10 124929" src="https://github.com/user-attachments/assets/e095cfe3-17b1-4494-9cc0-c0776529b6b7" />
+
+Step 2: Submit Test 1 — Phishing Triage (SOC-1)
+
+Click Report Phishing or Suspicious Email and enter these details:
+• Email Subject: Urgent: Wire Transfer Approval Required - CFO
+• Threat Category: Phishing / Suspicious Email
+• Sender Email / Malicious Link: billing-verify@apex-bank-secure.com
+• Description: Received suspicious wire request claiming to be from the CFO with an external login link.
+
+<img width="1891" height="896" alt="Screenshot 2026-12-10 124757" src="https://github.com/user-attachments/assets/7b5d90ec-b5f6-45eb-a1fc-93b5013f44d6" />
+
+• Click Send (or Create).
+
+<img width="1893" height="882" alt="Screenshot 2026-12-10 124821" src="https://github.com/user-attachments/assets/badf3c07-4076-49d7-a470-2d80faafad35" />
+
+
+### Step 3: Submit Test 2 — Critical P1 Malware Incident (SOC-2)
+
+Return to Security & Threat Reporting, click Report Security Incident or Malware, and enter:
+
+<img width="1905" height="902" alt="Screenshot 2026-12-10 124929" src="https://github.com/user-attachments/assets/43e06408-1fe4-4a00-ada3-61dca7fca193" />
+
+• Incident Title: Suspicious PowerShell Beacon & LSASS Dump Attempt
+• Threat Category: Malware / Ransomware Execution
+• Affected Hostname / Asset ID: FIN-WKS-042
+• Suspicious File Hash, IP, or URL: 185.220.101.45
+• Urgency: Critical
+• Description: EDR flagged encoded PowerShell execution attempting credential access on Finance workstation.
+
+<img width="1896" height="908" alt="Screenshot 2026-12-10 125140" src="https://github.com/user-attachments/assets/8df6d90b-a920-499c-ab35-740e799aa6f5" />
+
+• Click Send.
+
+<img width="1895" height="902" alt="Screenshot 2026-12-10 125225" src="https://github.com/user-attachments/assets/b22dce32-9cde-4b6d-871e-f79b43812f45" />
+
+
+### Step 4: Verify Your Automated Playbooks & SLA Timers
+
+1. Open SOC-1 and SOC-2 in your Jira agent queue (nolimitswebsoc.atlassian.net/jira/servicedesk/projects/SOC/queues).
+2. Verify that SOC-1 auto-escalated to High with the Phishing-Triage label and 3 phishing subtasks, while SOC-2 auto-escalated to Highest with the P1-Critical-SOC label and 4 NIST IR subtasks.
+
+<img width="1901" height="887" alt="Screenshot 2026-12-10 130008" src="https://github.com/user-attachments/assets/6c621854-e369-4d0e-97ea-5867ef4bca7d" />
+
+<img width="1897" height="907" alt="Screenshot 2026-12-10 125517" src="https://github.com/user-attachments/assets/d6a1efe3-7a6b-4767-aaed-fd16c51d8c1e" />
