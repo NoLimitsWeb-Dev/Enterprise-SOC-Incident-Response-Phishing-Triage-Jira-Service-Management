@@ -466,12 +466,51 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 
 ---
 
-• Create dashboard NoLimits SOC Operations & Threat Metrics (Dashboards > Create dashboard) with project = SOC gadgets: Filter Results, Pie Chart (Threat Category), Two-Dimensional Filter Statistics (Priority vs. Containment Status), and Created vs. Resolved.
+## Create dashboard NoLimits SOC Operations & Threat Metrics 
 
+* Click Dashboards > Create dashboard) with project = SOC gadgets: Filter Results, Pie Chart (Threat Category), Two-Dimensional Filter Statistics (Priority vs. Containment Status), and Created vs. Resolved.
 
-
-
-
+## Create Dashboard (NoLimits SOC Operations & Threat Metrics)
 
 <img width="1917" height="915" alt="image" src="https://github.com/user-attachments/assets/94f0b4f7-028b-458c-9d91-11e2a44596d2" />
+
+<img width="1912" height="912" alt="Screenshot 2026-12-11 131810" src="https://github.com/user-attachments/assets/a744626a-7500-496a-a048-c8fe72e9eddf" />
+
+2. Point Each One at Your Filter
+
+If you haven't saved SOC - All Incidents & Requests yet, open Filters (left sidebar) in a new tab so you don't lose this screen, run project = SOC, and save it. Then pick SOC - All Incidents & Requests inside each gadget:
+• Filter Results: Under Columns to display, keep Key, Summary, Threat Category, Indicator of Compromise (IoC), Priority, and Status, then click Save.
+• Pie Chart: Set Statistic Type to Threat Category, then click Save.
+• Two Dimensional Filter Statistics: Set XAxis to Priority and YAxis to Containment Status, then click Save.
+• Created vs. Resolved Chart: Leave the defaults (30 days) and click Save.
+
+<img width="1911" height="905" alt="image" src="https://github.com/user-attachments/assets/b69f2fd8-3e75-46af-a9eb-7794b88fa4ff" />
+
+3. Clean Up & Capture
+
+• Drag two gadgets into each column so there's no awkward scrolling, then click Done at the top right.
+
+---
+
+## Lessons Learned
+
+• "Ticket category" follows portal groups, not work types: Putting incident forms in Security & Threat Reporting caused "Ticket category" = Incidents to miss them. Removing that block let the priority rows apply cleanly.
+
+• Exclude subtasks from reporting filters: project = SOC alone inflates queue totals and dumps subtasks into Medium with Containment Status = None.
+
+• Refresh SLAs after editing goals: Existing tickets keep old targets until you trigger Refresh under SLAs.
+
+• Keep Edit work item clean: Selecting an extra field by mistake tells Jira to clear it on every run.
+
+• Separate platform incidents from config bugs: Spinning loaders and jira-fe errors during an Atlassian EU incident looked like broken rules until checked against Atlassian Status.
+
+## Skills Demonstrated
+
+• Jira Service Management portal, request type, and screen mapping
+
+• NIST SP 800-61 incident triage and phishing investigation workflows
+
+• No-code Jira Automation with conditions, field updates, and subtask generation
+
+• 24/7 priority-tiered SLA design and recalculation troubleshooting
 
