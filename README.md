@@ -469,5 +469,9 @@ Return to Security & Threat Reporting, click Report Security Incident or Malware
 • Create dashboard NoLimits SOC Operations & Threat Metrics (Dashboards > Create dashboard) with project = SOC gadgets: Filter Results, Pie Chart (Threat Category), Two-Dimensional Filter Statistics (Priority vs. Containment Status), and Created vs. Resolved.
 
 
+
+
+
+
 <img width="1917" height="915" alt="image" src="https://github.com/user-attachments/assets/94f0b4f7-028b-458c-9d91-11e2a44596d2" />
 
